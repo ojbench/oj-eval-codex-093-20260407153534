@@ -1,0 +1,5 @@
+# Ignore build artifacts
+CMakeFiles/
+CMakeCache.txt
+code
+*.o
